@@ -1,0 +1,10 @@
+numpy
+pandas
+torch
+torchvision
+scikit-image
+scipy
+scikit-learn
+rasterio
+Pillow
+pytest
