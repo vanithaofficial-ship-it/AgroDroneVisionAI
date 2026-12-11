@@ -278,8 +278,3 @@ The framework supports evaluation using:
 - Dice score when independent segmentation masks are available.
 - Classification threshold analysis.
 - Prediction uncertainty estimation.
-
-
-## License
-
-This project is available under the license specified in this repository.
