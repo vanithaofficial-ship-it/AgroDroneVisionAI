@@ -1,4 +1,3 @@
-"""Train leaf classifier and register probabilities using plot/date metadata."""
 import argparse
 from pathlib import Path
 import pandas as pd,numpy as np,torch
