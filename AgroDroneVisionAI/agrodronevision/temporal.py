@@ -1,4 +1,3 @@
-"""Prefix-only penalized Gaussian mean change detection; no backdated alerts."""
 import numpy as np
 import pandas as pd
 
