@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1492435552.svg)](https://doi.org/10.5281/zenodo.25084507)
+
 # AgroDroneVisionAI
 
 ## AI-Powered UAV and Computer Vision Framework for Early Crop Disease Detection
